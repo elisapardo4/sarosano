@@ -1,0 +1,19 @@
+SARÒ SANO — DOSSIER DIMOSTRATIVO TN 1.1
+Nuovo principio attivo — Domanda di prezzo e rimborso
+Esempio per il test del prototipo. Tutti i dati e i riferimenti sono fittizi.
+
+1. Inquadramento regolatorio del nuovo principio attivo e indicazione terapeutica richiesta
+Il principio attivo del caso dimostrativo è identificato come DEMO-001.
+L'indicazione terapeutica richiesta riguarda adulti con la patologia fittizia P-01, già trattati con la terapia standard. Nel caso simulato il medicinale segue una procedura europea centralizzata.
+
+2. Valore terapeutico aggiunto, bisogni clinici insoddisfatti e comparatori di riferimento
+Il bisogno clinico insoddisfatto riguarda i pazienti con risposta insufficiente alla terapia standard. Il comparatore di riferimento è la terapia standard C-01. Il valore terapeutico aggiunto viene discusso nel rapporto clinico sulla base dello studio comparativo simulato.
+
+Allegato A — Riassunto delle Caratteristiche del Prodotto (RCP / SmPC) e foglio illustrativo aggiornati
+Estratto dimostrativo, revisione 1. Il RCP e il foglio illustrativo identificano il principio attivo DEMO-001 e riportano l'indicazione terapeutica simulata per la patologia P-01.
+
+Allegato B — Provvedimento / parere di autorizzazione all'immissione in commercio (AIC / procedura europea)
+Estratto dimostrativo. Il provvedimento fittizio DEMO-AIC-001 identifica DEMO-001 e la relativa indicazione per la patologia P-01.
+
+Allegato C — Rapporto di valutazione clinica ed evidenze pivotali di efficacia e sicurezza
+Estratto dimostrativo. Lo studio pivotale simulato STUDIO-DEMO-01 confronta DEMO-001 con la terapia standard C-01. Il rapporto tratta gli esiti di efficacia e gli eventi avversi previsti nello scenario di prova.
